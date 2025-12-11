@@ -1,0 +1,5 @@
+# This directory stores raw dataset images
+# Expected structure:
+#   data/raw/bonafide/  - Real face images
+#   data/raw/spoof/     - Spoof attack images
+

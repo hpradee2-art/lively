@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Model files (large binaries)
+models/checkpoints/*.h5
+models/checkpoints/*.ckpt
+models/checkpoints/*.pb
+models/tflite/*.tflite
+!models/checkpoints/.gitkeep
+!models/tflite/.gitkeep
+
+# Data files (large datasets)
+data/raw/**/*
+data/processed/**/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Logs
+*.log
+logs/
+wandb/
+tensorboard_logs/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Android
+android/.gradle/
+android/app/build/
+android/app/.cxx/
+android/.idea/
+android/local.properties
+android/*.iml
+android/app/*.iml
+android/.externalNativeBuild/
+android/app/release/
+android/app/debug/
+
+# Test results
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+results/
+*.pkl
+*.pickle
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+

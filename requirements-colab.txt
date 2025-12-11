@@ -1,0 +1,34 @@
+# Colab-specific requirements for DesiLiveness
+# Use this file when running notebooks in Google Colab
+# Colab comes with some packages pre-installed, so this is a minimal set
+
+# Core dependencies (Colab-compatible versions)
+tensorflow==2.18.0
+tensorflow-model-optimization==0.8.0
+
+# Computer Vision
+opencv-python==4.9.0.80
+pillow==10.2.0
+
+# Scientific Computing
+numpy==1.26.4
+scipy==1.12.0
+
+# Utilities
+matplotlib==3.8.3
+tqdm==4.66.1
+einops==0.7.0
+
+# Model architectures
+timm==0.9.12
+
+# ONNX (optional)
+onnx==1.16.0
+onnxruntime==1.17.1
+
+# Experiment tracking (optional)
+wandb==0.16.2
+
+# Note: Colab includes Jupyter/IPython by default
+# Note: Colab includes some TensorFlow packages, but we pin versions for reproducibility
+

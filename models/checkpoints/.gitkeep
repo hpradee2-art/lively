@@ -1,0 +1,3 @@
+# This directory stores model checkpoints during training
+# Checkpoints will be saved here from notebooks/02_model_training.ipynb
+
